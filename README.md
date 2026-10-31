@@ -11,6 +11,10 @@ chmod +x auto_ssl.sh
 ```
 
 
+配置文件路径：/etc/nginx/sites-available
+
+index.html 文件路径：/var/www/html
+
 修改配置后重启 nginx 
 
 ```bash
