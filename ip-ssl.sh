@@ -57,12 +57,10 @@ chmod 600 "$LOG"
 
 log "检查系统依赖..."
 
-export DEBIAN_FRONTEND=noninteractive
-
-apt-get update -qq || fail "apt 软件源更新失败。"
-
-apt-get install -y curl openssl iproute2 python3 ca-certificates \
-    >>"$LOG" 2>&1 || fail "依赖安装失败。"
+for cmd in curl openssl ss python3; do
+    command -v "$cmd" >/dev/null 2>&1 ||
+        fail "缺少必要命令：$cmd，请手动安装后重试。"
+done
 
 # ==========================================
 # 用户输入公网 IPv4
