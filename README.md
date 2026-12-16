@@ -32,7 +32,7 @@ systemctl reload nginx
 
 
 ```bash
-wget -O auto_ssl.sh https://raw.githubusercontent.com/lisi-123/my-tools/main/ip-ssl.sh
+wget -O ip-ssl.sh https://raw.githubusercontent.com/lisi-123/my-tools/main/ip-ssl.sh
 chmod +x ip-ssl.sh
 ./ip-ssl.sh
 
