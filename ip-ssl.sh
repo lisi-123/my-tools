@@ -170,11 +170,6 @@ log "更新 acme.sh..."
 "$ACME" --upgrade >>"$LOG" 2>&1 ||
     fail "acme.sh 更新失败。"
 
-# 确认 IP 证书相关参数
-if ! "$ACME" --help 2>&1 | grep -q -- '--certificate-profile'; then
-    fail "当前 acme.sh 不支持 certificate-profile，请检查版本。"
-fi
-
 # ==========================================
 # 配置 Let's Encrypt
 # ==========================================
