@@ -1,4 +1,8 @@
-# nginx一键安装
+# 我的工具
+
+<br>
+
+## 1.nginx一键安装
 
 执行安装脚本：
 
@@ -21,3 +25,17 @@ index.html 文件路径：/var/www/html
 systemctl reload nginx
 
 ```
+
+<br>
+
+## 2.一键签发ip证书
+
+
+```bash
+wget -O auto_ssl.sh https://raw.githubusercontent.com/lisi-123/my-tools/main/ip-ssl.sh
+chmod +x ip-ssl.sh
+./ip-ssl.sh
+
+```
+
+
