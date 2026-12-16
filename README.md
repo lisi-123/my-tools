@@ -4,7 +4,7 @@
 
 
 ```bash
-wget -O auto_ssl.sh https://raw.githubusercontent.com/lisi-123/nginx-fs/main/auto_ssl.sh
+wget -O auto_ssl.sh https://raw.githubusercontent.com/lisi-123/my-tools/main/auto_ssl.sh
 chmod +x auto_ssl.sh
 ./auto_ssl.sh
 
